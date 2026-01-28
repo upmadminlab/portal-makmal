@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <title>Portal Pengurus Makmal Sains</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: Inter, sans-serif; background:#f3f4f6; }
+    .modal { position:fixed; inset:0; background:rgba(0,0,0,.4); display:flex; align-items:center; justify-content:center; }
+    .hidden { display:none; }
+  </style>
+</head>
+
+<body class="text-gray-800">
+
+<header class="bg-gray-900 text-white p-4 flex justify-between">
+  <div>
+    <h1 class="font-bold">Portal Pengurus Makmal Sains</h1>
+    <p class="text-xs text-gray-300">Universiti Kebangsaan Malaysia</p>
+  </div>
+  <button id="login-btn" class="bg-white text-black px-3 py-1 rounded text-sm">🔐 Admin</button>
+</header>
+
+<main class="max-w-4xl mx-auto p-6 space-y-6">
+
+  <!-- PROFILE -->
+  <section class="bg-white rounded p-6 shadow">
+    <h2 id="manager-name" class="text-xl font-bold">Dr. Ahmad Faisal bin Mohd Yusof</h2>
+    <p id="position-title" class="text-blue-600 font-semibold">Pengurus Makmal Sains</p>
+    <p id="faculty-name" class="text-sm text-gray-600">Fakulti Sains & Teknologi, UKM</p>
+  </section>
+
+  <!-- TABS -->
+  <section class="bg-white rounded p-6 shadow">
+    <div class="flex gap-3 border-b mb-4">
+      <button class="tab-btn border-b-2 border-blue-600" data-tab="profil">Profil</button>
+      <button class="tab-btn" data-tab="sop">SOP</button>
+      <button class="tab-btn" data-tab="tugas">Tanggungjawab</button>
+    </div>
+
+    <div id="profil-tab" class="tab-content">
+      <p id="academic-qualification">Master Sains, Univ
